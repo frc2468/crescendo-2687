@@ -1,0 +1,5 @@
+builds/
+*.aliases
+*.lvlps
+2024\ Robot\ Project/logs
+*.wpilog
